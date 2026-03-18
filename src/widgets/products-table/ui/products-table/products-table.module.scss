@@ -1,0 +1,142 @@
+.tableContainer {
+  position: relative;
+}
+
+.tableWrapper :global(table) {
+  table-layout: fixed;
+}
+
+.loadingBody {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: $size-loading-min-height;
+}
+
+.loadingOverlay {
+  position: absolute;
+  top: $size-table-header;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-overlay;
+  z-index: $z-index-overlay;
+}
+
+.tableWrapper :global(.ant-table-column-sorter) {
+  display: none;
+}
+
+.tableWrapper :global(.ant-table-thead > tr > th) {
+  background-color: $color-white;
+  color: $color-gray-500;
+  font-weight: $font-weight-medium;
+}
+
+.tableWrapper :global(.ant-table-thead > tr > th.ant-table-column-sort),
+.tableWrapper :global(.ant-table-thead > tr > th:hover) {
+  background-color: $color-white;
+}
+
+.container {
+  max-width: $size-content-max-width;
+  margin: 0 auto;
+  background-color: $color-white;
+  border-radius: $radius-xl;
+  padding: $spacing-xl $spacing-2xl;
+  box-shadow:
+    0 10px 15px -3px $color-shadow,
+    0 4px 6px -4px $color-shadow-sm;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  column-gap: $spacing-lg;
+  margin-bottom: $spacing-lg;
+}
+
+.ratingLow {
+  color: $color-red-500;
+  font-weight: $font-weight-semibold;
+}
+
+.title {
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+}
+
+.headerActions {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.nameCell {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+.nameThumb {
+  flex-shrink: 0;
+
+  img,
+  .nameThumbPlaceholder {
+    display: block;
+    width: $size-thumb;
+    height: $size-thumb;
+    border-radius: $radius-sm;
+    object-fit: cover;
+  }
+}
+
+.nameThumbPlaceholder {
+  background-color: $color-gray-300;
+}
+
+.nameText {
+  display: flex;
+  flex-direction: column;
+}
+
+.nameMain {
+  font-weight: $font-weight-medium;
+}
+
+.nameSecondary {
+  font-size: $font-size-xs;
+  color: $color-gray-500;
+}
+
+.vendorCell {
+  font-weight: $font-weight-semibold;
+}
+
+.priceCell {
+  white-space: nowrap;
+}
+
+.actionsCell {
+  display: flex;
+  gap: $spacing-sm;
+  justify-content: flex-end;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  width: 100%;
+
+  :global(.ant-pagination-total-text) {
+    margin-right: auto;
+  }
+}
+
+/* Вертикальная линия слева у выбранной строки */
+.container :global(.ant-table-tbody .ant-table-row-selected > td:first-child) {
+  box-shadow: inset $spacing-xs 0 0 0 var(--ant-color-primary);
+}

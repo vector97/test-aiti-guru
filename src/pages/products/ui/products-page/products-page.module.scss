@@ -1,0 +1,31 @@
+.layout {
+  min-height: 100vh;
+}
+
+.header {
+  height: auto;
+  background: $color-white;
+  padding: $spacing-md $spacing-2xl;
+  box-shadow: 0 1px 2px $color-shadow;
+}
+
+.headerInner {
+  max-width: $size-content-max-width;
+  margin: 0 auto;
+  padding: 0 $spacing-2xl;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: $spacing-2xl;
+  align-items: center;
+}
+
+.title {
+  color: $color-gray-900;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+}
+
+.content {
+  padding: $spacing-2xl;
+  background: $color-gray-200;
+}

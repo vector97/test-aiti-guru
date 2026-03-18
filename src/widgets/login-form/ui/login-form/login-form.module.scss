@@ -1,0 +1,101 @@
+.card {
+  width: $size-card-width;
+  max-width: 100%;
+  padding: $spacing-4xl $spacing-5xl $spacing-3xl;
+  background: linear-gradient(180deg, $color-white 0%, $color-gray-100 100%);
+  border-radius: $radius-2xl;
+  box-shadow:
+    0 20px 60px $color-shadow-md,
+    0 8px 20px $color-shadow;
+  border: 1px solid $color-gray-400;
+  text-align: left;
+
+  :global(.ant-form-item) {
+    margin-bottom: $spacing-lg;
+  }
+
+  :global(.ant-input),
+  :global(.ant-input-affix-wrapper) {
+    border-radius: $radius-lg;
+  }
+
+  :global(.ant-checkbox-wrapper) {
+    font-size: $font-size-sm;
+    color: $color-gray-600;
+  }
+
+  :global(.ant-btn-primary) {
+    height: $spacing-5xl;
+    border-radius: $radius-md;
+    font-weight: $font-weight-medium;
+    background: linear-gradient(180deg, $color-blue-500 0%, $color-blue-600 100%);
+  }
+}
+
+.logoWrapper {
+  width: $size-logo-wrapper;
+  height: $size-logo-wrapper;
+  border-radius: $radius-full;
+  margin: 0 auto $spacing-2xl;
+  border: 1px solid $color-gray-300;
+  box-shadow:
+    0 8px 20px $color-shadow,
+    0 0 0 $spacing-xs $color-overlay-light;
+  background: radial-gradient(circle at 30% 30%, $color-white 0, $color-gray-300 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  width: $size-logo;
+  height: $size-logo-height;
+  object-fit: contain;
+}
+
+.title {
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: $spacing-2xl;
+  font-size: $font-size-sm;
+  color: $color-gray-500;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  margin: $spacing-sm 0 $spacing-md;
+  color: $color-gray-500;
+  font-size: $font-size-sm;
+}
+
+.separatorLine {
+  flex: 1;
+  height: 1px;
+  background-color: $color-gray-300;
+}
+
+.separatorText {
+  white-space: nowrap;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  gap: $spacing-xs;
+  font-size: $font-size-sm;
+  color: $color-gray-600;
+}
+
+.link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: $color-blue-500;
+  cursor: pointer;
+  text-decoration: underline;
+}
